@@ -1,0 +1,6 @@
+{
+  "name": "PhysiTest 12 - Đánh Giá Thường Xuyên Vật Lí 12",
+  "description": "Hệ thống kiểm tra và đánh giá thường xuyên môn Vật Lí 12 THPT (Chương trình GDPT 2018) gồm 4 dạng thức: Trắc nghiệm 4 lựa chọn, Trắc nghiệm Đúng/Sai, Kéo thả nội dung và Điền khuyết; kèm bảng thống kê kết quả giáo viên và AI trợ lý ôn tập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
